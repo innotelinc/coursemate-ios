@@ -40,6 +40,15 @@ a session id and a server token on the device, so the honest answers on the App
 Privacy page need a decision about that data — "nothing is collected" would not be
 one. Write the policy, then its URL here.
 
+The name in the table is this draft's choice and **Apple will not take it**:
+`CourseMate` is already used on the App Store by a different developer. The release
+job's attempt to set it came back `409
+ENTITY_ERROR.ATTRIBUTE.INVALID.DUPLICATE.DIFFERENT_ACCOUNT`, so the record still
+reads `COURSEMATE Buddy`. Choose a name Apple accepts — the app calls itself
+`CourseMate for iOS` on its landing page, which is the obvious candidate — and put
+it here and in `innotelinc/mintmark`'s `coursemate/store.json`; the same job applies
+it. The other route is a trademark claim with Apple.
+
 ### Promotional text (161) — 161 characters
 
 ```text
