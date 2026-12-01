@@ -18,7 +18,7 @@ who owns the product. Treat them as a draft to approve: change the copy here and
 
 | Field | Limit | Value |
 | --- | --- | --- |
-| Name | 30 | `CourseMate` |
+| Name | 30 | `CourseMate for iOS` |
 | Subtitle | 30 | `Answers during any lecture` |
 | Keywords | 100 | `study,lecture,notes,transcript,answers,quiz,course,college,exam,replaykit,live,activity` |
 | Support URL | — | `https://coursemate.innotel.tech/` |
@@ -40,14 +40,15 @@ a session id and a server token on the device, so the honest answers on the App
 Privacy page need a decision about that data — "nothing is collected" would not be
 one. Write the policy, then its URL here.
 
-The name in the table is this draft's choice and **Apple will not take it**:
-`CourseMate` is already used on the App Store by a different developer. The release
-job's attempt to set it came back `409
-ENTITY_ERROR.ATTRIBUTE.INVALID.DUPLICATE.DIFFERENT_ACCOUNT`, so the record still
-reads `COURSEMATE Buddy`. Choose a name Apple accepts — the app calls itself
-`CourseMate for iOS` on its landing page, which is the obvious candidate — and put
-it here and in `innotelinc/mintmark`'s `coursemate/store.json`; the same job applies
-it. The other route is a trademark claim with Apple.
+The name is `CourseMate for iOS` because plain `CourseMate` is **not available**:
+it is already used on the App Store by a different developer, and the release job's
+attempt to set it came back `409
+ENTITY_ERROR.ATTRIBUTE.INVALID.DUPLICATE.DIFFERENT_ACCOUNT`. The suffix is the name
+the app already uses for itself on its landing page and in its README, and Apple
+takes it. It is recorded in `innotelinc/mintmark`'s `coursemate/store.json` too; the
+release job applies it from there to the app information's `en-US` name, which is
+where App Store Connect keeps the listing name. A trademark claim with Apple is the
+only route to the shorter name.
 
 ### Promotional text (161) — 161 characters
 
