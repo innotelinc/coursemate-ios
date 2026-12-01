@@ -411,6 +411,7 @@ exercised on a device. Expect to fix signing identifiers on first open.
 | [docs/stack.md](docs/stack.md) | this app's role in the Innotel Platform Stack (mobile capture) |
 | [docs/release.md](docs/release.md) | the App Store Connect key, TestFlight, and why it is not an APNs key |
 | [docs/device-verification.md](docs/device-verification.md) | proving a card, a tap and a broadcast on a real phone |
+| [docs/APP-STORE-LISTING.md](docs/APP-STORE-LISTING.md) | the App Store copy, and the fact that it was written rather than transcribed |
 
 ## Known limits
 
