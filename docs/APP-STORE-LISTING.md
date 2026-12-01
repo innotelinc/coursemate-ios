@@ -45,9 +45,11 @@ it is already used on the App Store by a different developer, and the release jo
 attempt to set it came back `409
 ENTITY_ERROR.ATTRIBUTE.INVALID.DUPLICATE.DIFFERENT_ACCOUNT`. The suffix is the name
 the app already uses for itself on its landing page and in its README, and Apple
-takes it. It is recorded in `innotelinc/mintmark`'s `coursemate/store.json` too; the
-release job applies it from there to the app information's `en-US` name, which is
-where App Store Connect keeps the listing name. A trademark claim with Apple is the
+takes it: the release job applied it on 2026-12-01 and the record that read
+`COURSEMATE Buddy` now reads `CourseMate for iOS`. It is recorded in
+`innotelinc/mintmark`'s `coursemate/store.json` too, and applied from there to the
+app information's `en-US` name, which is where App Store Connect keeps the listing
+name. A trademark claim with Apple is the
 only route to the shorter name.
 
 ### Promotional text (161) — 161 characters
